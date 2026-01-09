@@ -1,0 +1,410 @@
+<html>
+<body>
+<pre>
+<h1>�Vision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ��Vision V5.35.0.0
+Copyright (C) 2021 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: 1 Administrator, 1, LIC=FYKYW-Q18XX-JJ96S-LLN6L-JICF0-XU5N4
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.35.0.2
+Toolchain Path:  d:\Keil_v5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.35.0.2
+Dialog DLL:      DCM.DLL V1.17.3.0
+Target DLL:      STLink\ST-LINKIII-KEIL_SWO.dll V3.0.9.0
+Dialog DLL:      TCM.DLL V1.53.0.0
+ 
+<h2>Project:</h2>
+C:\Users\Administrator\Desktop\RS485\Ethernet_Rs485\MDK-ARM\Ethernet_Rs485.uvprojx
+Project File Date:  12/27/2025
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'd:\Keil_v5\ARM\ARMCC\Bin'
+Build target 'Ethernet_Rs485'
+compiling w5500.c...
+compiling socket.c...
+..\MY_W5500\socket.c(211): error:  #20: identifier "Sn_MR_TCP" is undefined
+      case Sn_MR_TCP4 :  // IPv4 TCP模式
+..\MY_W5500\socket.c(212): warning:  #223-D: function "getSIPR" declared implicitly
+          getSIPR(taddr);       // 获取本地IP地址
+..\MY_W5500\socket.c(216): warning:  #223-D: function "getLLAR" declared implicitly
+          getLLAR(taddr);       // 获取本地链路层地址
+..\MY_W5500\socket.c(235): error:  #20: identifier "Sn_MR_UDP" is undefined
+      case Sn_MR_UDP :     // UDP模式
+..\MY_W5500\socket.c(238): error:  #20: identifier "Sn_MR_MACRAW" is undefined
+      case Sn_MR_MACRAW :  // MAC原始套接�?
+..\MY_W5500\socket.c(239): error:  #20: identifier "Sn_MR_IPRAW" is undefined
+      case Sn_MR_IPRAW4 :  // IPv4 IP原始套接�?
+..\MY_W5500\socket.c(264): error:  #20: identifier "Sn_MR_MACRAW" is undefined
+          case Sn_MR_MACRAW:  // MAC原始套接�?
+..\MY_W5500\socket.c(265): error:  #20: identifier "Sn_MR2_DHAM" is undefined
+              if ((flag & (SF_DHA_MANUAL | SF_FORCE_ARP)) != 0) {
+..\MY_W5500\socket.c(265): error:  #20: identifier "Sn_MR2_FARP" is undefined
+              if ((flag & (SF_DHA_MANUAL | SF_FORCE_ARP)) != 0) {
+..\MY_W5500\socket.c(269): error:  #20: identifier "Sn_MR_TCP" is undefined
+          case Sn_MR_TCP4:    // IPv4 TCP
+..\MY_W5500\socket.c(272): error:  #20: identifier "Sn_MR_MULTI" is undefined
+              if ((flag & (SF_MULTI_ENABLE | SF_UNI_BLOCK)) != 0) {
+..\MY_W5500\socket.c(272): error:  #20: identifier "Sn_MR_UNIB" is undefined
+              if ((flag & (SF_MULTI_ENABLE | SF_UNI_BLOCK)) != 0) {
+..\MY_W5500\socket.c(276): error:  #20: identifier "Sn_MR_IPRAW" is undefined
+          case Sn_MR_IPRAW4:  // IPv4 IP原始套接�?
+..\MY_W5500\socket.c(321): warning:  #223-D: function "setSn_MR" declared implicitly
+      setSn_MR(sn, (protocol | (flag & 0xF0)));
+..\MY_W5500\socket.c(324): warning:  #223-D: function "setSn_MR2" declared implicitly
+      setSn_MR2(sn, flag & 0x03);  // IPv6相关模式配置
+..\MY_W5500\socket.c(336): warning:  #223-D: function "setSn_PORTR" declared implicitly
+      setSn_PORTR(sn, port);
+..\MY_W5500\socket.c(337): warning:  #223-D: function "setSn_CR" declared implicitly
+      setSn_CR(sn, Sn_CR_OPEN);
+..\MY_W5500\socket.c(337): error:  #20: identifier "Sn_CR_OPEN" is undefined
+      setSn_CR(sn, Sn_CR_OPEN);
+..\MY_W5500\socket.c(338): warning:  #223-D: function "getSn_CR" declared implicitly
+      while (getSn_CR(sn));  // 等待命令执行完成
+..\MY_W5500\socket.c(354): warning:  #223-D: function "getSn_SR" declared implicitly
+      while (getSn_SR(sn) == SOCK_CLOSED);
+..\MY_W5500\socket.c(354): error:  #20: identifier "SOCK_CLOSED" is undefined
+      while (getSn_SR(sn) == SOCK_CLOSED);
+..\MY_W5500\socket.c(203): warning:  #177-D: variable "local_port"  was declared but never referenced
+      uint16_t local_port = 0;
+..\MY_W5500\socket.c(382): warning:  #223-D: function "setSn_CR" declared implicitly
+      setSn_CR(sn, Sn_CR_CLOSE);
+..\MY_W5500\socket.c(382): error:  #20: identifier "Sn_CR_CLOSE" is undefined
+      setSn_CR(sn, Sn_CR_CLOSE);
+..\MY_W5500\socket.c(383): warning:  #223-D: function "getSn_CR" declared implicitly
+      while (getSn_CR(sn));  // 等待命令执行完成
+..\MY_W5500\socket.c(386): warning:  #223-D: function "setSn_IR" declared implicitly
+      setSn_IR(sn, 0xFF);
+..\MY_W5500\socket.c(395): warning:  #223-D: function "getSn_SR" declared implicitly
+      while (getSn_SR(sn) != SOCK_CLOSED);
+..\MY_W5500\socket.c(395): error:  #20: identifier "SOCK_CLOSED" is undefined
+      while (getSn_SR(sn) != SOCK_CLOSED);
+..\MY_W5500\socket.c(407): warning:  #223-D: function "getSn_MR" declared implicitly
+      CHECK_TCPMODE();   // 检查TCP模式
+..\MY_W5500\socket.c(408): warning:  #223-D: function "getSn_SR" declared implicitly
+      CHECK_SOCKINIT();  // 检查初始化状�?
+..\MY_W5500\socket.c(408): error:  #20: identifier "SOCK_INIT" is undefined
+      CHECK_SOCKINIT();  // 检查初始化状�?
+..\MY_W5500\socket.c(411): warning:  #223-D: function "setSn_CR" declared implicitly
+      setSn_CR(sn, Sn_CR_LISTEN);
+..\MY_W5500\socket.c(411): error:  #20: identifier "Sn_CR_LISTEN" is undefined
+      setSn_CR(sn, Sn_CR_LISTEN);
+..\MY_W5500\socket.c(412): warning:  #223-D: function "getSn_CR" declared implicitly
+      while (getSn_CR(sn));  // 等待命令执行完成
+..\MY_W5500\socket.c(415): warning:  #223-D: function "getSn_SR" declared implicitly
+      while (getSn_SR(sn) != SOCK_LISTEN) {
+..\MY_W5500\socket.c(415): error:  #20: identifier "SOCK_LISTEN" is undefined
+      while (getSn_SR(sn) != SOCK_LISTEN) {
+..\MY_W5500\socket.c(456): warning:  #223-D: function "getSn_MR" declared implicitly
+      CHECK_TCPMODE();   // 检查TCP模式
+..\MY_W5500\socket.c(457): warning:  #223-D: function "getSn_SR" declared implicitly
+      CHECK_SOCKINIT();  // 检查初始化状�?
+..\MY_W5500\socket.c(457): error:  #20: identifier "SOCK_INIT" is undefined
+      CHECK_SOCKINIT();  // 检查初始化状�?
+..\MY_W5500\socket.c(479): warning:  #223-D: function "setSn_DPORTR" declared implicitly
+      setSn_DPORTR(sn, port);
+..\MY_W5500\socket.c(484): warning:  #223-D: function "getSn_MR" declared implicitly
+          if (getSn_MR(sn) & 0x08) {
+..\MY_W5500\socket.c(485): warning:  #223-D: function "setSn_DIP6R" declared implicitly
+              setSn_DIP6R(sn, addr);
+..\MY_W5500\socket.c(486): warning:  #223-D: function "setSn_CR" declared implicitly
+              setSn_CR(sn, Sn_CR_CONNECT6);
+..\MY_W5500\socket.c(486): error:  #20: identifier "Sn_CR_CONNECT6" is undefined
+              setSn_CR(sn, Sn_CR_CONNECT6);
+..\MY_W5500\socket.c(491): warning:  #223-D: function "getSn_MR" declared implicitly
+          if (getSn_MR(sn) == Sn_MR_TCP6) {
+..\MY_W5500\socket.c(494): warning:  #223-D: function "setSn_DIPR" declared implicitly
+          setSn_DIPR(sn, addr);
+..\MY_W5500\socket.c(495): warning:  #223-D: function "setSn_CR" declared implicitly
+          setSn_CR(sn, Sn_CR_CONNECT);
+..\MY_W5500\socket.c(495): error:  #20: identifier "Sn_CR_CONNECT" is undefined
+          setSn_CR(sn, Sn_CR_CONNECT);
+..\MY_W5500\socket.c(499): warning:  #223-D: function "getSn_CR" declared implicitly
+      while (getSn_CR(sn));
+..\MY_W5500\socket.c(507): warning:  #223-D: function "getSn_SR" declared implicitly
+      while (getSn_SR(sn) != SOCK_ESTABLISHED) {
+..\MY_W5500\socket.c(507): error:  #20: identifier "SOCK_ESTABLISHED" is undefined
+      while (getSn_SR(sn) != SOCK_ESTABLISHED) {
+..\MY_W5500\socket.c(509): warning:  #223-D: function "getSn_IR" declared implicitly
+          if (getSn_IR(sn) & Sn_IR_TIMEOUT) {
+..\MY_W5500\socket.c(509): error:  #20: identifier "Sn_IR_TIMEOUT" is undefined
+          if (getSn_IR(sn) & Sn_IR_TIMEOUT) {
+..\MY_W5500\socket.c(510): warning:  #223-D: function "setSn_IR" declared implicitly
+              setSn_IR(sn, Sn_IR_TIMEOUT);
+..\MY_W5500\socket.c(514): error:  #20: identifier "SOCK_CLOSED" is undefined
+          if (getSn_SR(sn) == SOCK_CLOSED) {
+..\MY_W5500\socket.c(529): warning:  #223-D: function "getSn_MR" declared implicitly
+      CHECK_TCPMODE();   // 检查TCP模式
+..\MY_W5500\socket.c(532): warning:  #223-D: function "getSn_SR" declared implicitly
+      if (getSn_SR(sn) != SOCK_CLOSED) {
+..\MY_W5500\socket.c(532): error:  #20: identifier "SOCK_CLOSED" is undefined
+      if (getSn_SR(sn) != SOCK_CLOSED) {
+..\MY_W5500\socket.c(533): warning:  #223-D: function "setSn_CR" declared implicitly
+          setSn_CR(sn, Sn_CR_DISCON);
+..\MY_W5500\socket.c(533): error:  #20: identifier "Sn_CR_DISCON" is undefined
+          setSn_CR(sn, Sn_CR_DISCON);
+..\MY_W5500\socket.c(534): warning:  #223-D: function "getSn_CR" declared implicitly
+          while (getSn_CR(sn));  // 等待命令执行
+..\MY_W5500\socket.c(547): warning:  #223-D: function "getSn_IR" declared implicitly
+              if (getSn_IR(sn) & Sn_IR_TIMEOUT) {
+..\MY_W5500\socket.c(547): error:  #20: identifier "Sn_IR_TIMEOUT" is undefined
+              if (getSn_IR(sn) & Sn_IR_TIMEOUT) {
+..\MY_W5500\socket.c(610): warning:  #223-D: function "getSn_TxMAX" declared implicitly
+      freesize = getSn_TxMAX(sn);
+..\MY_W5500\socket.c(617): warning:  #223-D: function "getSn_TX_FSR" declared implicitly
+          freesize = (uint16_t)getSn_TX_FSR(sn);
+..\MY_W5500\socket.c(618): warning:  #223-D: function "getSn_SR" declared implicitly
+          tmp = getSn_SR(sn);
+..\MY_W5500\socket.c(621): error:  #20: identifier "SOCK_ESTABLISHED" is undefined
+          if ((tmp != SOCK_ESTABLISHED) && (tmp != SOCK_CLOSE_WAIT)) {
+..\MY_W5500\socket.c(621): error:  #20: identifier "SOCK_CLOSE_WAIT" is undefined
+          if ((tmp != SOCK_ESTABLISHED) && (tmp != SOCK_CLOSE_WAIT)) {
+..\MY_W5500\socket.c(622): error:  #20: identifier "SOCK_CLOSED" is undefined
+              if (tmp == SOCK_CLOSED) {
+..\MY_W5500\socket.c: 39 warnings, 30 errors
+compiling wizchip_conf.c...
+..\MY_W5500\wizchip_conf.c(444): warning:  #223-D: function "CHIPLOCK" declared implicitly
+              CHIPLOCK();
+..\MY_W5500\wizchip_conf.c(447): warning:  #223-D: function "NETLOCK" declared implicitly
+              NETLOCK();
+..\MY_W5500\wizchip_conf.c(450): warning:  #223-D: function "PHYLOCK" declared implicitly
+              PHYLOCK();
+..\MY_W5500\wizchip_conf.c(455): warning:  #223-D: function "CHIPUNLOCK" declared implicitly
+              CHIPUNLOCK();
+..\MY_W5500\wizchip_conf.c(458): warning:  #223-D: function "NETUNLOCK" declared implicitly
+              NETUNLOCK();
+..\MY_W5500\wizchip_conf.c(461): warning:  #223-D: function "PHYUNLOCK" declared implicitly
+              PHYUNLOCK();
+..\MY_W5500\wizchip_conf.c(465): warning:  #223-D: function "getSYSR" declared implicitly
+          *(uint8_t*)arg = getSYSR() >> 5;
+..\MY_W5500\wizchip_conf.c(501): warning:  #223-D: function "setINTPTMR" declared implicitly
+          setINTPTMR(*(uint16_t*)arg);
+..\MY_W5500\wizchip_conf.c(504): warning:  #223-D: function "getINTPTMR" declared implicitly
+          *(uint16_t*)arg = getINTPTMR();
+..\MY_W5500\wizchip_conf.c(520): warning:  #223-D: function "getVER" declared implicitly
+          *(uint16_t*)arg = getVER();
+..\MY_W5500\wizchip_conf.c(606): warning:  #223-D: function "setSLPSR" declared implicitly
+          setSLPSR(*(uint8_t*)arg);
+..\MY_W5500\wizchip_conf.c(609): warning:  #223-D: function "getSLPSR" declared implicitly
+          *(uint8_t*)arg = getSLPSR();
+..\MY_W5500\wizchip_conf.c(624): warning:  #223-D: function "getSYSR" declared implicitly
+      uint8_t islock = getSYSR();
+..\MY_W5500\wizchip_conf.c(649): warning:  #223-D: function "CHIPUNLOCK" declared implicitly
+      CHIPUNLOCK();
+..\MY_W5500\wizchip_conf.c(651): warning:  #223-D: function "getSHAR" declared implicitly
+      getSHAR(mac);
+..\MY_W5500\wizchip_conf.c(652): warning:  #223-D: function "getGAR" declared implicitly
+      getGAR(gw);  getSUBR(sn);  getSIPR(sip); getGA6R(gw6); getSUB6R(sn6); getLLAR(lla); getGUAR(gua);
+..\MY_W5500\wizchip_conf.c(652): warning:  #223-D: function "getSUBR" declared implicitly
+      getGAR(gw);  getSUBR(sn);  getSIPR(sip); getGA6R(gw6); getSUB6R(sn6); getLLAR(lla); getGUAR(gua);
+..\MY_W5500\wizchip_conf.c(652): warning:  #223-D: function "getSIPR" declared implicitly
+      getGAR(gw);  getSUBR(sn);  getSIPR(sip); getGA6R(gw6); getSUB6R(sn6); getLLAR(lla); getGUAR(gua);
+..\MY_W5500\wizchip_conf.c(652): warning:  #223-D: function "getGA6R" declared implicitly
+      getGAR(gw);  getSUBR(sn);  getSIPR(sip); getGA6R(gw6); getSUB6R(sn6); getLLAR(lla); getGUAR(gua);
+..\MY_W5500\wizchip_conf.c(652): warning:  #223-D: function "getSUB6R" declared implicitly
+      getGAR(gw);  getSUBR(sn);  getSIPR(sip); getGA6R(gw6); getSUB6R(sn6); getLLAR(lla); getGUAR(gua);
+..\MY_W5500\wizchip_conf.c(652): warning:  #223-D: function "getLLAR" declared implicitly
+      getGAR(gw);  getSUBR(sn);  getSIPR(sip); getGA6R(gw6); getSUB6R(sn6); getLLAR(lla); getGUAR(gua);
+..\MY_W5500\wizchip_conf.c(652): warning:  #223-D: function "getGUAR" declared implicitly
+      getGAR(gw);  getSUBR(sn);  getSIPR(sip); getGA6R(gw6); getSUB6R(sn6); getLLAR(lla); getGUAR(gua);
+..\MY_W5500\wizchip_conf.c(653): warning:  #223-D: function "setSYCR0" declared implicitly
+      setSYCR0(SYCR0_RST);
+..\MY_W5500\wizchip_conf.c(653): error:  #20: identifier "SYCR0_RST" is undefined
+      setSYCR0(SYCR0_RST);
+..\MY_W5500\wizchip_conf.c(654): warning:  #223-D: function "getSYCR0" declared implicitly
+      getSYCR0(); // for delay
+..\MY_W5500\wizchip_conf.c(656): warning:  #223-D: function "NETUNLOCK" declared implicitly
+      NETUNLOCK();
+..\MY_W5500\wizchip_conf.c(658): warning:  #223-D: function "setSHAR" declared implicitly
+      setSHAR(mac);
+..\MY_W5500\wizchip_conf.c(659): warning:  #223-D: function "setGAR" declared implicitly
+      setGAR(gw);
+..\MY_W5500\wizchip_conf.c(660): warning:  #223-D: function "setSUBR" declared implicitly
+      setSUBR(sn);
+..\MY_W5500\wizchip_conf.c(661): warning:  #223-D: function "setSIPR" declared implicitly
+      setSIPR(sip);
+..\MY_W5500\wizchip_conf.c(662): warning:  #223-D: function "setGA6R" declared implicitly
+      setGA6R(gw6);
+..\MY_W5500\wizchip_conf.c(663): warning:  #223-D: function "setSUB6R" declared implicitly
+      setSUB6R(sn6);
+..\MY_W5500\wizchip_conf.c(664): warning:  #223-D: function "setLLAR" declared implicitly
+      setLLAR(lla);
+..\MY_W5500\wizchip_conf.c(665): warning:  #223-D: function "setGUAR" declared implicitly
+      setGUAR(gua);
+..\MY_W5500\wizchip_conf.c(666): error:  #20: identifier "SYSR_CHPL" is undefined
+      if (islock & SYSR_CHPL) {
+..\MY_W5500\wizchip_conf.c(667): warning:  #223-D: function "CHIPLOCK" declared implicitly
+          CHIPLOCK();
+..\MY_W5500\wizchip_conf.c(669): error:  #20: identifier "SYSR_NETL" is undefined
+      if (islock & SYSR_NETL) {
+..\MY_W5500\wizchip_conf.c(670): warning:  #223-D: function "NETLOCK" declared implicitly
+          NETLOCK();
+..\MY_W5500\wizchip_conf.c(725): warning:  #223-D: function "setSn_TXBUF_SIZE" declared implicitly
+              setSn_TXBUF_SIZE(i, txsize[i]);
+..\MY_W5500\wizchip_conf.c(771): warning:  #223-D: function "setSn_RXBUF_SIZE" declared implicitly
+              setSn_RXBUF_SIZE(i, rxsize[i]);
+..\MY_W5500\wizchip_conf.c(786): warning:  #223-D: function "setIRCLR" declared implicitly
+      setIRCLR(ir);
+..\MY_W5500\wizchip_conf.c(789): warning:  #223-D: function "setSn_IRCLR" declared implicitly
+              setSn_IRCLR(i, 0xFF);
+..\MY_W5500\wizchip_conf.c(792): warning:  #223-D: function "setSLIRCLR" declared implicitly
+      setSLIRCLR(slir);
+..\MY_W5500\wizchip_conf.c(814): warning:  #111-D: statement is unreachable
+      setIR(ir);
+..\MY_W5500\wizchip_conf.c(814): warning:  #223-D: function "setIR" declared implicitly
+      setIR(ir);
+..\MY_W5500\wizchip_conf.c(819): warning:  #223-D: function "setSn_IR" declared implicitly
+              setSn_IR(ir, 0xff);
+..\MY_W5500\wizchip_conf.c(840): warning:  #223-D: function "getIR" declared implicitly
+      ir  = getIR();
+..\MY_W5500\wizchip_conf.c(841): warning:  #223-D: function "getSIR" declared implicitly
+      sir = getSIR();
+..\MY_W5500\wizchip_conf.c(856): warning:  #223-D: function "getSLIR" declared implicitly
+      ret = (((uint32_t)getSLIR()) << 16) | ret;
+..\MY_W5500\wizchip_conf.c(880): warning:  #223-D: function "setIMR" declared implicitly
+      setIMR(imr);
+..\MY_W5500\wizchip_conf.c(881): warning:  #223-D: function "setSIMR" declared implicitly
+      setSIMR(simr);
+..\MY_W5500\wizchip_conf.c(885): warning:  #223-D: function "setSLIMR" declared implicitly
+      setSLIMR(slimr);
+..\MY_W5500\wizchip_conf.c(903): warning:  #223-D: function "getIMR" declared implicitly
+      imr  = getIMR();
+..\MY_W5500\wizchip_conf.c(904): warning:  #223-D: function "getSIMR" declared implicitly
+      simr = getSIMR();
+..\MY_W5500\wizchip_conf.c(918): warning:  #223-D: function "getSLIMR" declared implicitly
+      ret = (((uint32_t)getSLIMR()) << 16) | ret;
+..\MY_W5500\wizchip_conf.c(944): warning:  #223-D: function "wiz_mdio_read" declared implicitly
+      if (wiz_mdio_read(PHYRAR_BMSR) & BMSR_LINK_STATUS) {
+..\MY_W5500\wizchip_conf.c(944): error:  #20: identifier "PHYRAR_BMSR" is undefined
+      if (wiz_mdio_read(PHYRAR_BMSR) & BMSR_LINK_STATUS) {
+..\MY_W5500\wizchip_conf.c(944): error:  #20: identifier "BMSR_LINK_STATUS" is undefined
+      if (wiz_mdio_read(PHYRAR_BMSR) & BMSR_LINK_STATUS) {
+..\MY_W5500\wizchip_conf.c(953): warning:  #111-D: statement is unreachable
+      return tmp;
+..\MY_W5500\wizchip_conf.c(979): warning:  #223-D: function "wiz_mdio_read" declared implicitly
+      if (wiz_mdio_read(PHYRAR_BMCR) & BMCR_PWDN) {
+..\MY_W5500\wizchip_conf.c(979): error:  #20: identifier "PHYRAR_BMCR" is undefined
+      if (wiz_mdio_read(PHYRAR_BMCR) & BMCR_PWDN) {
+..\MY_W5500\wizchip_conf.c(979): error:  #20: identifier "BMCR_PWDN" is undefined
+      if (wiz_mdio_read(PHYRAR_BMCR) & BMCR_PWDN) {
+..\MY_W5500\wizchip_conf.c(987): warning:  #111-D: statement is unreachable
+      return tmp;
+..\MY_W5500\wizchip_conf.c(1177): warning:  #223-D: function "wiz_mdio_write" declared implicitly
+      wiz_mdio_write(PHYRAR_BMCR, wiz_mdio_read(PHYRAR_BMCR) | BMCR_RST);
+..\MY_W5500\wizchip_conf.c(1177): error:  #20: identifier "PHYRAR_BMCR" is undefined
+      wiz_mdio_write(PHYRAR_BMCR, wiz_mdio_read(PHYRAR_BMCR) | BMCR_RST);
+..\MY_W5500\wizchip_conf.c(1177): warning:  #223-D: function "wiz_mdio_read" declared implicitly
+      wiz_mdio_write(PHYRAR_BMCR, wiz_mdio_read(PHYRAR_BMCR) | BMCR_RST);
+..\MY_W5500\wizchip_conf.c(1177): error:  #20: identifier "BMCR_RST" is undefined
+      wiz_mdio_write(PHYRAR_BMCR, wiz_mdio_read(PHYRAR_BMCR) | BMCR_RST);
+..\MY_W5500\wizchip_conf.c(1204): warning:  #223-D: function "wiz_mdio_read" declared implicitly
+      uint16_t tmp = wiz_mdio_read(PHYRAR_BMCR);
+..\MY_W5500\wizchip_conf.c(1204): error:  #20: identifier "PHYRAR_BMCR" is undefined
+      uint16_t tmp = wiz_mdio_read(PHYRAR_BMCR);
+..\MY_W5500\wizchip_conf.c(1206): warning:  #223-D: function "setPHYCR1" declared implicitly
+          setPHYCR1(getPHYCR1() | PHYCR1_TE);
+..\MY_W5500\wizchip_conf.c(1206): warning:  #223-D: function "getPHYCR1" declared implicitly
+          setPHYCR1(getPHYCR1() | PHYCR1_TE);
+..\MY_W5500\wizchip_conf.c(1206): error:  #20: identifier "PHYCR1_TE" is undefined
+          setPHYCR1(getPHYCR1() | PHYCR1_TE);
+..\MY_W5500\wizchip_conf.c(1207): warning:  #223-D: function "setPHYCR0" declared implicitly
+          setPHYCR0(PHYCR0_AUTO);
+..\MY_W5500\wizchip_conf.c(1207): error:  #20: identifier "PHYCR0_AUTO" is undefined
+          setPHYCR0(PHYCR0_AUTO);
+..\MY_W5500\wizchip_conf.c(1209): warning:  #223-D: function "setPHYCR1" declared implicitly
+          setPHYCR1(getPHYCR1() & ~PHYCR1_TE);
+..\MY_W5500\wizchip_conf.c(1209): warning:  #223-D: function "getPHYCR1" declared implicitly
+          setPHYCR1(getPHYCR1() & ~PHYCR1_TE);
+..\MY_W5500\wizchip_conf.c(1209): error:  #20: identifier "PHYCR1_TE" is undefined
+          setPHYCR1(getPHYCR1() & ~PHYCR1_TE);
+..\MY_W5500\wizchip_conf.c(1211): error:  #20: identifier "BMCR_ANE" is undefined
+              tmp |= BMCR_ANE;
+..\MY_W5500\wizchip_conf.c(1213): error:  #20: identifier "BMCR_ANE" is undefined
+              tmp &= ~(BMCR_ANE | BMCR_DPX | BMCR_SPD);
+..\MY_W5500\wizchip_conf.c(1213): error:  #20: identifier "BMCR_DPX" is undefined
+              tmp &= ~(BMCR_ANE | BMCR_DPX | BMCR_SPD);
+..\MY_W5500\wizchip_conf.c(1213): error:  #20: identifier "BMCR_SPD" is undefined
+              tmp &= ~(BMCR_ANE | BMCR_DPX | BMCR_SPD);
+..\MY_W5500\wizchip_conf.c(1221): warning:  #223-D: function "wiz_mdio_write" declared implicitly
+          wiz_mdio_write(PHYRAR_BMCR, tmp);
+..\MY_W5500\wizchip_conf.c(1239): warning:  #223-D: function "wiz_mdio_read" declared implicitly
+      tmp = wiz_mdio_read(PHYRAR_BMCR);
+..\MY_W5500\wizchip_conf.c(1239): error:  #20: identifier "PHYRAR_BMCR" is undefined
+      tmp = wiz_mdio_read(PHYRAR_BMCR);
+..\MY_W5500\wizchip_conf.c(1240): warning:  #223-D: function "getPHYCR1" declared implicitly
+      if (getPHYCR1() & PHYCR1_TE) {
+..\MY_W5500\wizchip_conf.c(1240): error:  #20: identifier "PHYCR1_TE" is undefined
+      if (getPHYCR1() & PHYCR1_TE) {
+..\MY_W5500\wizchip_conf.c(1243): error:  #20: identifier "BMCR_ANE" is undefined
+          phyconf->mode   = (tmp & BMCR_ANE) ? PHY_MODE_AUTONEGO : PHY_MODE_MANUAL;
+..\MY_W5500\wizchip_conf.c(1245): error:  #20: identifier "BMCR_DPX" is undefined
+      phyconf->duplex = (tmp & BMCR_DPX) ? PHY_DUPLEX_FULL   : PHY_DUPLEX_HALF;
+..\MY_W5500\wizchip_conf.c(1246): error:  #20: identifier "BMCR_SPD" is undefined
+      phyconf->speed  = (tmp & BMCR_SPD) ? PHY_SPEED_100     : PHY_SPEED_10;
+..\MY_W5500\wizchip_conf.c(1252): warning:  #223-D: function "getPHYSR" declared implicitly
+      tmp = getPHYSR();
+..\MY_W5500\wizchip_conf.c(1253): warning:  #223-D: function "getPHYCR1" declared implicitly
+      if (getPHYCR1() & PHYCR1_TE) {
+..\MY_W5500\wizchip_conf.c(1253): error:  #20: identifier "PHYCR1_TE" is undefined
+      if (getPHYCR1() & PHYCR1_TE) {
+..\MY_W5500\wizchip_conf.c(1258): error:  #20: identifier "PHYSR_SPD" is undefined
+      phyconf->speed  = (tmp & PHYSR_SPD) ? PHY_SPEED_10    : PHY_SPEED_100;
+..\MY_W5500\wizchip_conf.c(1259): error:  #20: identifier "PHYSR_DPX" is undefined
+      phyconf->duplex = (tmp & PHYSR_DPX) ? PHY_DUPLEX_HALF : PHY_DUPLEX_FULL;
+..\MY_W5500\wizchip_conf.c(1273): warning:  #223-D: function "wiz_mdio_read" declared implicitly
+      tmp = wiz_mdio_read(PHYRAR_BMCR);
+..\MY_W5500\wizchip_conf.c(1273): error:  #20: identifier "PHYRAR_BMCR" is undefined
+      tmp = wiz_mdio_read(PHYRAR_BMCR);
+..\MY_W5500\wizchip_conf.c(1275): error:  #20: identifier "BMCR_PWDN" is undefined
+          tmp |= BMCR_PWDN;
+..\MY_W5500\wizchip_conf.c(1277): error:  #20: identifier "BMCR_PWDN" is undefined
+          tmp &= ~BMCR_PWDN;
+..\MY_W5500\wizchip_conf.c(1279): warning:  #223-D: function "wiz_mdio_write" declared implicitly
+      wiz_mdio_write(PHYRAR_BMCR, tmp);
+..\MY_W5500\wizchip_conf.c(1286): warning:  #223-D: function "setSLDIP6R" declared implicitly
+          setSLDIP6R(arp->destinfo.ip);
+..\MY_W5500\wizchip_conf.c(1287): warning:  #223-D: function "setSLCR" declared implicitly
+          setSLCR(SLCR_ARP6);
+..\MY_W5500\wizchip_conf.c(1287): error:  #20: identifier "SLCR_ARP6" is undefined
+          setSLCR(SLCR_ARP6);
+..\MY_W5500\wizchip_conf.c(1289): warning:  #223-D: function "setSLDIP4R" declared implicitly
+          setSLDIP4R(arp->destinfo.ip);
+..\MY_W5500\wizchip_conf.c(1290): warning:  #223-D: function "setSLCR" declared implicitly
+          setSLCR(SLCR_ARP4);
+..\MY_W5500\wizchip_conf.c(1290): error:  #20: identifier "SLCR_ARP4" is undefined
+          setSLCR(SLCR_ARP4);
+..\MY_W5500\wizchip_conf.c: 75 warnings, 30 errors
+"Ethernet_Rs485\Ethernet_Rs485.axf" - 60 Error(s), 114 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.8.0.pack
+                ARM.CMSIS.5.8.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.5.0
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32F4xx_DFP.3.1.1.pack
+                Keil.STM32F4xx_DFP.3.1.1
+                STMicroelectronics STM32F4 Series Device Support
+
+<h2>Collection of Component include folders:</h2>
+  .\RTE\_Ethernet_Rs485
+  d:\Keil_v5\Arm\Packs\ARM\CMSIS\5.8.0\CMSIS\Core\Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:5.5.0
+      Include file:  CMSIS\Core\Include\tz_context.h
+Target not created.
+Build Time Elapsed:  00:00:00
+</pre>
+</body>
+</html>

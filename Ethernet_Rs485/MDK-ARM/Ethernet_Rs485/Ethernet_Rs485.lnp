@@ -1,0 +1,26 @@
+--cpu=Cortex-M4.fp.sp
+"ethernet_rs485\startup_stm32f407xx.o"
+"ethernet_rs485\main.o"
+"ethernet_rs485\gpio.o"
+"ethernet_rs485\spi.o"
+"ethernet_rs485\stm32f4xx_it.o"
+"ethernet_rs485\stm32f4xx_hal_msp.o"
+"ethernet_rs485\stm32f4xx_hal_spi.o"
+"ethernet_rs485\stm32f4xx_hal_rcc.o"
+"ethernet_rs485\stm32f4xx_hal_rcc_ex.o"
+"ethernet_rs485\stm32f4xx_hal_flash.o"
+"ethernet_rs485\stm32f4xx_hal_flash_ex.o"
+"ethernet_rs485\stm32f4xx_hal_flash_ramfunc.o"
+"ethernet_rs485\stm32f4xx_hal_gpio.o"
+"ethernet_rs485\stm32f4xx_hal_dma_ex.o"
+"ethernet_rs485\stm32f4xx_hal_dma.o"
+"ethernet_rs485\stm32f4xx_hal_pwr.o"
+"ethernet_rs485\stm32f4xx_hal_pwr_ex.o"
+"ethernet_rs485\stm32f4xx_hal_cortex.o"
+"ethernet_rs485\stm32f4xx_hal.o"
+"ethernet_rs485\stm32f4xx_hal_exti.o"
+"ethernet_rs485\system_stm32f4xx.o"
+--strict --scatter "Ethernet_Rs485\Ethernet_Rs485.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Ethernet_Rs485.map" -o Ethernet_Rs485\Ethernet_Rs485.axf
